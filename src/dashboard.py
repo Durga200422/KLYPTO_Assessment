@@ -158,7 +158,9 @@ with tab2:
     col_ml_1, col_ml_2 = st.columns([1, 2])
     
     with col_ml_1:
-        st.dataframe(ml_res.style.highlight_max(axis=0, color='#00441b'), use_container_width=True)
+        st.dataframe(
+        ml_res.style.highlight_max(axis=0, props='background-color: #00441b; color: white; font-weight: bold;'), 
+        use_container_width=True)
         
         # Safely find best model
         best_idx = ml_res['Profit Factor'].idxmax()

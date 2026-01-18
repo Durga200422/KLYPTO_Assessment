@@ -1,0 +1,14 @@
+Task 1.2 & 1.3 – Data Cleaning & Merging Report
+===============================================
+
+Spot: NaNs fixed: 0 -> 0
+Spot: Capped 23 outliers (> 5.0% move).
+Spot: calculated dynamic 'atm_strike' column.
+Futures: NaNs fixed: 0 -> 0
+Futures: Capped 23 outliers (> 5.0% move).
+Options: NaNs fixed: 449208 -> 374340
+Options: Capped 8972 extreme anomalies (> 500%).
+
+--- Alignment & Merging ---
+Alignment: Intersecting 18717 spot rows with 18717 futures rows -> 18717 aligned timestamps.
+Merging: Created data/nifty_merged_5min.csv with shape (187170, 15)

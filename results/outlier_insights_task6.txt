@@ -1,0 +1,6 @@
+=== TASK 6.3: OUTLIER INSIGHTS SUMMARY ===
+
+1. Performance Multiplier: Outliers earn 7.1x more than normal wins.
+2. Volatility Context: Outliers avg ATR = 0.12 vs Normal = 0.12
+3. Trend Strength: Outliers occur when EMA Gap is 1.7x wider.
+4. Dominant Regime: Most outliers happen in Downtrend (-1).
